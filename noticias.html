@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Noticias</title>
+  <link rel="stylesheet" href="stilos/stilo.css">
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+
+  <!-- ESTILOS SOLO PARA NOTICIAS -->
+  <style>
+    .noticias-contenedor {
+      max-width: 1200px;
+      margin: 40px auto;
+      padding: 0 20px;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 30px;
+    }
+
+    .noticia {
+      background: #ffffff;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .noticia:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 10px 25px rgba(0,0,0,0.25);
+    }
+
+    .noticia img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .contenido-noticia {
+      padding: 20px;
+      flex-grow: 1;
+    }
+
+    .contenido-noticia h3 {
+      margin-top: 0;
+      margin-bottom: 10px;
+      font-size: 1.3rem;
+    }
+
+    .contenido-noticia p {
+      font-size: 1rem;
+      line-height: 1.5;
+      color: #555;
+    }
+
+    .noticia a {
+      margin: 20px;
+      margin-top: auto;
+      padding: 12px;
+      text-align: center;
+      text-decoration: none;
+      background: #333;
+      color: #fff;
+      border-radius: 8px;
+      font-weight: bold;
+      transition: background 0.3s ease;
+    }
+
+    .noticia a:hover {
+      background: #000;
+    }
+
+    @media (max-width: 900px) {
+      .noticias-contenedor {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 600px) {
+      .noticias-contenedor {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>Museo del Artesano</h1>
+  <nav>
+    <a href="index.html">Inicio</a>
+    <a href="historia.html">Historia</a>
+    <a href="conocenos.html">Conócenos</a>
+    <a href="noticias.html">Noticias</a>
+  </nav>
+</header>
+
+<section>
+  <h2 style="text-align:center;">Descubre las noticias</h2>
+
+  <div class="noticias-contenedor">
+
+    <div class="noticia">
+      <img src="img/aniver.jpg" alt="Exposición artesanal">
+      <div class="contenido-noticia">
+        <h3>Primer aniversario del museo del artesano</h3>
+        <p>
+          El Museo del Artesano cumple un año despues de su gran inaguración,
+        celebrando los logros de las y
+          los artesanos.
+        </p>
+      </div>
+      <a href="https://www.facebook.com/ValorPorYucatann/posts/primer-aniversario-del-museo-del-artesano-tixhualactun-valladolid/1147807457531761/">Leer más</a>
+    </div>
+
+    <div class="noticia">
+      <img src="img/jor.jpg" alt="Taller de bordado">
+      <div class="contenido-noticia">
+        <h3>El pueblo maya brilla en música y bordados</h3>
+        <p>
+      Se vivió una jornada cultural que puso fin a la
+      conmemoración del Día Internacional de los Pueblos Indígenas.
+        </p>
+      </div>
+      <a href="https://panoramapeninsular.com.mx/yucatan/el-pueblo-maya-brilla-en-tixhualactun-con-musica-bordados-y-tradiciones/">Leer más</a>
+    </div>
+
+    <div class="noticia">
+      <img src="img/noticia3.jpeg" alt="Evento cultural">
+      <div class="contenido-noticia">
+        <h3>El poder de las artesanas de Tixhualactún</h3>
+        <p>
+      Uno de los mayores orgullos del pueblo es su cooperativa 
+      de mujeres artesanas. 
+        </p>
+      </div>
+      <a href="https://blog.casasenvalladolid.com/2025/05/23/el-poder-de-las-artesanas-de-tixhualactun/">Leer más</a>
+    </div>
+
+    <div class="noticia">
+      <img src="img/inag.jpg" alt="Reconocimiento">
+      <div class="contenido-noticia">
+        <h3>Inaguración del Museo del Artesano</h3>
+        <p>
+         Con una inversión de poco más de un millón y medio de pesos se llevó
+          a cabo la inauguración del Museo del Artesano en la comisaría de Tixhualactun
+        </p>
+      </div>
+      <a href="https://www.el-observador.com.mx/politica/inauguran-el-museo-del-artesano-en-tixhualactun/">Leer más</a>
+    </div>
+
+    <div class="noticia">
+      <img src="img/museo.jpeg" alt="Visita escolar">
+      <div class="contenido-noticia">
+        <h3>Visita escolar al museo</h3>
+        <p>
+          Estudiantes visitan el museo para conocer de cerca
+          el proceso del bordado tradicional.
+        </p>
+      </div>
+      <a href="https://www.facebook.com/share/p/17rRphK91F/">Leer más</a>
+    </div>
+
+    <div class="noticia">
+      <img src="img/pe.png" alt="Tradición viva">
+      <div class="contenido-noticia">
+        <h3>Se presentó el documental y foto-libro elaborados para el proyecto #AIEC2025</h3>
+        <p>
+        Estos materiales reúnen las técnicas, 
+        historias y puntadas más representativas de 
+        25 maestras bordadoras de 25 municipios del estado
+        </p>
+      </div>
+      <a href="https://www.instagram.com/p/DSLNWCgCS0L/">Leer más</a>
+    </div>
+
+  </div>
+</section>
+
+<footer>
+  <p>Tixhualactún, Valladolid, Yucatán</p>
+  <p>Tel: 985 100 7434, 985 108 7443</p>
+</footer>
+
+</body>
+</html>

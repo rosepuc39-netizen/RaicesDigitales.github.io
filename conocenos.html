@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Conócenos</title>
+  <link rel="stylesheet" href="stilos/stilo.css">
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+
+  <!-- ESTILOS SOLO PARA LA GALERÍA -->
+  <style>
+    .titulo-galeria {
+      text-align: center;
+      font-size: 2rem;
+      margin: 50px 0 30px;
+    }
+
+    .galeria {
+      max-width: 1200px;
+      margin: 0 auto 60px;
+      padding: 0 20px;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 25px;
+    }
+
+    .galeria img {
+      width: 100%;
+      height: 220px;
+      object-fit: cover;
+      border-radius: 10px;
+      border: 4px solid #ddd;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .galeria img:hover {
+      transform: scale(1.05);
+      box-shadow: 0 8px 18px rgba(0,0,0,0.3);
+    }
+
+    @media (max-width: 900px) {
+      .galeria {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 600px) {
+      .galeria {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <h1>Museo del Artesano</h1>
+  <nav>
+    <a href="index.html">Inicio</a>
+    <a href="historia.html">Historia</a>
+    <a href="conocenos.html">Conócenos</a>
+    <a href="noticias.html">Noticias</a>
+  </nav>
+</header>
+
+<section>
+  <h2>Ven a descubrir el alma de los hilos en Tixhualactún</h2>
+  <p>
+    En el corazón de Yucatán te espera el Museo del Artesano de Tixhualactún, un espacio 
+    donde cada puntada cuenta una historia y cada color refleja la herencia de nuestro pueblo.
+  </p>
+  <p>
+    Sumérgete en el arte del bordado tradicional, conoce las técnicas que han
+    pasado de generación en generación
+    y déjate inspirar por las manos que transforman hilos en cultura.
+  </p>
+  <p>
+    Vive la experiencia, aprende, observa y siente la esencia de nuestra identidad.
+  </p>
+</section>
+<h2 class="titulo-galeria">Galería</h2>
+
+<div class="galeria">
+  <img src="image/1.jpeg" alt="Galería 1">
+  <img src="image/2.jpeg" alt="Galería 2">
+  <img src="image/3.jpeg" alt="Galería 3">
+  <img src="image/4.jpeg" alt="Galería 4">
+  <img src="image/5.jpeg" alt="Galería 5">
+  <img src="image/6.jpeg" alt="Galería 6">
+  <img src="image/7.jpeg" alt="Galería 7">
+  <img src="image/8.jpeg" alt="Galería 8">
+  <img src="image/9.jpeg" alt="Galería 9">
+  <img src="image/10.jpeg" alt="Galería 10">
+  <img src="image/11.jpeg" alt="Galería 11">
+</div>
+
+<footer>
+  <p>Tixhualactún, Valladolid, Yucatán</p>
+  <p>Tel: 985 100 7434, 985 108 7443</p>
+</footer>
+
+</body>
+</html>

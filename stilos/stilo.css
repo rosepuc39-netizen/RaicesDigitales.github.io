@@ -1,0 +1,297 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #dce2cc;
+    margin: 0;
+    padding: 0;
+  }
+  
+  header {
+    background-color: #7b8b5c;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+  }
+  
+  header h1 {
+    margin: 0;
+    font-size: 24px;
+  }
+  
+  nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 12px;
+    font-weight: 600;
+  }
+  
+  nav a:hover {
+    text-decoration: underline;
+  }
+  
+  section {
+    padding: 30px;
+    min-height: 70vh;
+  }
+  
+  /* Productos */
+  .productos {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+  }
+  
+  .producto {
+    background: white;
+    border-radius: 12px;
+    box-shadow: 0 3px 5px rgba(0,0,0,0.2);
+    padding: 15px;
+    width: 200px;
+    text-align: center;
+  }
+  
+  .producto img {
+    width: 100%;
+    border-radius: 8px;
+  }
+  
+  button {
+    background-color: #7b8b5c;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 6px;
+    cursor: pointer;
+  }
+  
+  button:hover {
+    background-color: #5f6e45;
+  }
+  
+  /* Footer */
+  footer {
+    background-color: #7b8b5c;
+    color: white;
+    text-align: center;
+    padding: 15px;
+  }
+  
+  .redes a {
+    color: white;
+    margin: 0 10px;
+    font-size: 24px;
+    text-decoration: none;
+    transition: transform 0.2s;
+  }
+  
+  .redes a:hover {
+    transform: scale(1.2);
+  }
+  /* Centrar los productos en el catálogo */
+.productos {
+  display: flex;
+  justify-content: center; /* centra horizontalmente los productos */
+  flex-wrap: wrap;         /* permite que pasen a la siguiente línea si no caben */
+  gap: 20px;               /* espacio entre los productos */
+  text-align: center;      /* centra el texto dentro de cada cuadro */
+}
+
+.producto {
+  width: 220px;            /* tamaño fijo o ajustable del cuadro */
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  padding: 10px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  background-color: #fff;
+  transition: transform 0.2s ease;
+}
+
+.producto:hover {
+  transform: scale(1.03);  /* efecto suave al pasar el mouse */
+}
+/* Centrar títulos y subtítulos del catálogo */
+section h2,
+section h3 {
+  text-align: center;
+}
+
+
+  
+  /* Modal */
+  .modal {
+    display: none;
+    position: fixed;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: rgba(0,0,0,0.6);
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .modal-contenido {
+    background: #fff;
+    padding: 30px;
+    border-radius: 10px;
+    text-align: center;
+    width: 90%;
+    max-width: 400px;
+  }
+  /*logo de chuuj*/
+  /* ===== Encabezado ===== */
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #A2AE83;
+  padding: 10px 25px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+/* Solo acomoda el logo al lado del título */
+.titulo-logo {
+  display: flex;
+  align-items: center;
+  gap: 8px; /* espacio entre logo y texto */
+}
+
+.titulo-logo img {
+  height: 50px; /* ajusta según tu logo */
+}
+/*css de soporte */
+/* Estructura general */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: Arial, sans-serif;
+}
+
+/* Contenido principal */
+section {
+  max-width: 600px;        /* ancho cómodo para leer */
+  margin: 40px auto;       /* centrado horizontal */
+  padding: 20px;
+  line-height: 1.5;
+}
+
+/* Formulario de contacto */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;               /* espacio entre elementos XD */
+  margin-top: 15px;
+}
+
+label {
+  font-weight: bold;
+}
+
+input,
+textarea {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  box-sizing: border-box;
+}
+
+button {
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+#mensaje-confirm {
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+/* RESET BÁSICO */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* ENCABEZADO */
+header {
+  background-color: #5a3e2b;
+  color: white;
+  padding: 20px;
+  text-align: center;
+}
+
+header h1 {
+  margin-bottom: 10px;
+}
+
+nav a {
+  color: white;
+  margin: 0 15px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+nav a:hover {
+  text-decoration: underline;
+}
+
+/* BANNER */
+.imagen-principal {
+  width: 100%;        /* ocupa todo el ancho */
+  height: auto;       /* mantiene proporción */
+  display: block;     /* elimina espacios raros */
+}
+
+
+.banner-contenido {
+  background-color: rgba(0, 0, 0, 0.6);
+  color: white;
+  padding: 30px 50px;
+  text-align: center;
+  border-radius: 10px;
+}
+
+.banner-contenido h2 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+
+.banner-contenido p {
+  font-size: 1.2rem;
+}
+
+/* CONTENIDO */
+.contenido {
+  max-width: 900px;
+  margin: auto;
+  padding: 40px 20px;
+}
+
+.contenido h2 {
+  margin-top: 25px;
+  margin-bottom: 10px;
+  color: #5a3e2b;
+}
+
+.contenido p {
+  margin-bottom: 10px;
+  line-height: 1.6;
+}
+
+/* FOOTER */
+footer {
+  background-color: #333;
+  color: white;
+  text-align: center;
+  padding: 20px;
+  margin-top: 40px;
+}
+body {
+  text-align: center;
+}
+
